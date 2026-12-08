@@ -67,7 +67,7 @@ Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conheci
 - Visual Studio Code
 - Vite
 - Canva
-- 
+
 ---
 
 ## Projetos em destaque
