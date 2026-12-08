@@ -11,13 +11,13 @@
 
 ## Sobre mim
 
-Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade São Judas Tadeu (USJT)** e técnico em TI formado pelo Senac.
+Olá! Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade São Judas Tadeu (USJT) e técnico em Informática formado pelo Senac.
 
-Tenho interesse em desenvolvimento de software e busco evoluir tanto no back-end quanto no front-end por meio de cursos, estudos e projetos práticos.
+Sou interessado em tecnologia e desenvolvimento de software, sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e transformar conhecimentos em soluções práticas.
 
-Atualmente, estou aprofundando meus conhecimentos em **C#, .NET, ASP.NET Core MVC, Entity Framework Core e bancos de dados relacionais**, com foco na construção de aplicações organizadas, funcionais e bem estruturadas.
+Tenho direcionado meus estudos ao desenvolvimento Full Stack, com foco em C#, .NET, ASP.NET Core, Entity Framework Core e SQL Server no back-end, além de Vue.js, TypeScript, JavaScript, HTML e CSS no front-end.
 
-Utilizo o GitHub para compartilhar meus projetos, registrar minha evolução e colocar em prática os conhecimentos adquiridos durante minha formação.
+Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conhecimentos, explorar novas tecnologias e adquirir experiência no desenvolvimento de aplicações web.
 
 ---
 
