@@ -38,15 +38,6 @@ Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conheci
 - Arquitetura MVC e separação de responsabilidades
 - Validação de dados e regras de negócio
 
-### Backend
-- C# e plataforma .NET
-- ASP.NET Core Web API e MVC
-- Entity Framework Core
-- Desenvolvimento de APIs REST
-- Arquitetura em camadas e padrão MVC
-- Autenticação e autorização com JWT
-- Validação de dados e regras de negócio
-
 ### Frontend
 - Vue.js 3
 - TypeScript e JavaScript
