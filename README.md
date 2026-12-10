@@ -3,8 +3,7 @@
 
 # Guilherme Segatto 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=BC13FE&center=true&vCenter=true&width=600&lines=An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Desenvolvedor+C%23+e+.NET;Desenvolvimento+Backend+e+Frontend)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=BC13FE&center=true&vCenter=true&width=600&lines=Systems+Analysis+and+Development;C%23+and+.NET+Developer;Backend+and+Frontend+Development)](https://git.io/typing-svg)
 </div>
 
 ---
@@ -68,12 +67,12 @@ Currently, I work on personal and academic projects to apply my knowledge, explo
 
 
 [![🛒 VaImports — E-commerce Full-Stack](https://img.shields.io/badge/GitHub-VaImports-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/VaImports)
----
+
 [![📚 WebLib — Sistema de Gerenciamento de Biblioteca](https://img.shields.io/badge/GitHub-WebLib-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/WebLib)
----
+
 ### 
 [![🌐 BuscarCEP](https://img.shields.io/badge/GitHub-BuscarCEP-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/BuscarCEP)
----
+
 [![💻 InnovaTech](https://img.shields.io/badge/GitHub-InnovaTech-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/InnovaTech)
 ---
 
