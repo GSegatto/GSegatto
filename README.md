@@ -9,19 +9,19 @@
 
 ---
 
-## Sobre mim
+## About me
 
-Olá! Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade São Judas Tadeu (USJT) e técnico em Informática formado pelo Senac.
+Hello! I am a Systems Analysis and Development student at São Judas Tadeu University (USJT) and a Computer Technician graduated from Senac.
 
-Sou interessado em tecnologia e desenvolvimento de software, sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e transformar conhecimentos em soluções práticas.
+I am interested in technology and software development, always looking to learn new tools, improve my skills, and turn knowledge into practical solutions.
 
-Tenho direcionado meus estudos ao desenvolvimento Full Stack, com foco em C#, .NET, ASP.NET Core, Entity Framework Core e SQL Server no back-end, além de Vue.js, TypeScript, JavaScript, HTML e CSS no front-end.
+I have been focusing my studies on Full Stack development, with an emphasis on C#, .NET, ASP.NET Core, Entity Framework Core, and SQL Server on the back-end, as well as Vue.js, TypeScript, JavaScript, HTML, and CSS on the front-end.
 
-Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conhecimentos, explorar novas tecnologias e adquirir experiência no desenvolvimento de aplicações web.
+Currently, I work on personal and academic projects to apply my knowledge, explore new technologies, and gain experience in web application development.
 
 ---
 
-## Linguagens e tecnologias
+## Languages and technologies
 
 <div align="center">
 
@@ -29,30 +29,30 @@ Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conheci
 
 </div>
 
-### Back-end e desenvolvimento web
+### Back-end and web development
 
-- C# e plataforma .NET
+- C# and .NET platform
 - ASP.NET Core MVC
 - Entity Framework Core
-- Desenvolvimento de APIs REST
-- Arquitetura MVC e separação de responsabilidades
-- Validação de dados e regras de negócio
+- REST API development
+- MVC architecture and separation of concerns
+- Data validation and business rules
 
 ### Frontend
 - Vue.js 3
-- TypeScript e JavaScript
-- HTML5 e CSS3
-- Tailwind CSS e Bootstrap
-- Pinia e Vue Router
-- Consumo de APIs com Axios
+- TypeScript and JavaScript
+- HTML5 and CSS3
+- Tailwind CSS and Bootstrap
+- Pinia and Vue Router
+- Consuming APIs with Axios
 
-### Banco de dados
+### Database
 - SQL Server
 - MySQL
 - SQL
 - Entity Framework Core Migrations
 
-### Ferramentas
+### Tools
 - Git e GitHub
 - Visual Studio
 - Visual Studio Code
@@ -61,7 +61,7 @@ Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conheci
 
 ---
 
-## Projetos em destaque
+## Featured Projects
 
 ### 
 
@@ -77,7 +77,7 @@ Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conheci
 [![💻 InnovaTech](https://img.shields.io/badge/GitHub-InnovaTech-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/InnovaTech)
 ---
 
-## Estatísticas do GitHub
+## GitHub Stats
 
 <div align="center">
 
@@ -89,15 +89,15 @@ Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conheci
 
 ---
 
-## Atualmente estudando
+## Currently Studying
 
-- C# e recursos avançados da plataforma .NET.
-- ASP.NET Core e desenvolvimento de APIs REST.
-- Entity Framework Core e otimização de consultas.
-- SQL Server e modelagem de dados.
-- Vue.js e TypeScript.
-- Arquitetura de software e padrões de projeto.
-- Boas práticas de desenvolvimento e segurança.
+- C# and advanced features of the .NET platform.
+- ASP.NET Core and developing REST APIs.
+- Entity Framework Core and query optimization.
+- SQL Server and data modeling.
+- Vue.js and TypeScript.
+- Software architecture and design patterns.
+- Development best practices and security.
 
 
 ---
