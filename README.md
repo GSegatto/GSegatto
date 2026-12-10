@@ -63,65 +63,18 @@ Atualmente, desenvolvo projetos pessoais e acadêmicos para aplicar meus conheci
 
 ## Projetos em destaque
 
-### 🛒 VaImports — E-commerce Full-Stack
+### 
 
-Aplicação de comércio eletrônico desenvolvida para gerenciamento de vendas de produtos eletrônicos, integrando frontend, backend e banco de dados.
 
-O projeto contempla funcionalidades de compra, gerenciamento administrativo, controle de estoque e processamento demonstrativo de pagamentos.
 
-**Principais funcionalidades:**
-- Catálogo de produtos com categorias, variantes e galeria de imagens.
-- Carrinho de compras e checkout.
-- Autenticação com JWT e renovação de sessão com Refresh Tokens.
-- Gerenciamento de clientes, endereços e pedidos.
-- Cupons de desconto e cálculo de frete.
-- Controle de estoque por variante.
-- Expiração automática de pedidos com pagamento pendente.
-- Dashboard administrativo com indicadores e gráficos.
-
-**Tecnologias:** C#, .NET 10, ASP.NET Core Web API, Entity Framework Core, SQL Server, Vue.js 3, TypeScript, Pinia, Tailwind CSS e Axios.
-
-[![Repositório](https://img.shields.io/badge/GitHub-VaImports-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/VaImports)
-
-<sub>Observação: o fluxo de pagamentos é simulado e não possui integração com instituições financeiras ou gateways reais.</sub>
-
+[![🛒 VaImports — E-commerce Full-Stack](https://img.shields.io/badge/GitHub-VaImports-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/VaImports)
 ---
-
-### 📚 WebLib — Sistema de Gerenciamento de Biblioteca
-
-Sistema web desenvolvido com ASP.NET Core MVC como projeto de estudo, aplicando conceitos de arquitetura, persistência de dados e regras de negócio.
-
-**Principais funcionalidades:**
-- Gerenciamento de livros, autores, editoras, categorias e usuários.
-- Controle de exemplares e empréstimos.
-- Organização do código em Models, Views, Controllers, Repositories e Services.
-- Integração com banco de dados e utilização de migrations.
-
-**Tecnologias:** C#, .NET, ASP.NET Core MVC, Entity Framework Core, SQL Server e Bootstrap.
-
-[![Repositório](https://img.shields.io/badge/GitHub-WebLib-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/WebLib)
-[![Demonstração](https://img.shields.io/badge/YouTube-Demonstração-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ud_VIjblMJQ)
-
+[![📚 WebLib — Sistema de Gerenciamento de Biblioteca](https://img.shields.io/badge/GitHub-WebLib-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/WebLib)
 ---
-
-### 🌐 BuscarCEP
-
-Aplicação web para consulta de CEP utilizando a API ViaCEP, com apresentação dos dados retornados e interface desenvolvida com HTML e CSS.
-
-**Tecnologias:** HTML5, CSS3, JavaScript e API ViaCEP.
-
-[![Repositório](https://img.shields.io/badge/GitHub-BuscarCEP-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/BuscarCEP)
-
+### 
+[![🌐 BuscarCEP](https://img.shields.io/badge/GitHub-BuscarCEP-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/BuscarCEP)
 ---
-
-### 💻 InnovaTech
-
-Projeto de desenvolvimento frontend com foco na construção de interfaces web e aplicação de recursos do Bootstrap.
-
-**Tecnologias:** HTML5, CSS3 e Bootstrap.
-
-[![Repositório](https://img.shields.io/badge/GitHub-InnovaTech-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/InnovaTech)
-
+[![💻 InnovaTech](https://img.shields.io/badge/GitHub-InnovaTech-181717?style=for-the-badge&logo=github)](https://github.com/GSegatto/InnovaTech)
 ---
 
 ## Estatísticas do GitHub
